@@ -1,0 +1,1 @@
+# safelife-japan-app
